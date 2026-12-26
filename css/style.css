@@ -403,7 +403,7 @@ body {
 .section-heading {
   font-size: 36px;
   font-weight: 800;
-  color: #0b1628;
+  color: var(--blue);
   letter-spacing: -0.02em;
   margin-bottom: 12px;
 }
